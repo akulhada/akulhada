@@ -2,23 +2,41 @@
   "login": "akulhada",
   "name": "Advait Kulhada",
   "role": ["Software engineer building", "security and AI systems"],
-  "theme": { "light": "#0F5C5C", "dark": "#12494A", "accent_on_dark": "#6CCBC1" },
-  "quote": ["A good trap and a good photograph", "need the same thing: knowing where", "someone will look."],
+  "links": {
+    "LinkedIn": "https://www.linkedin.com/in/advait-kulhada-ab7497138",
+    "Website": "",
+    "DeceptiForge demo video": "https://youtu.be/8HOHHayxvO4",
+    "All repositories": "https://github.com/akulhada?tab=repositories"
+  },
   "quote_by": "Advait Kulhada, engineer and event photographer",
+  "quotes": [
+    "A good trap and a good photograph need the same thing: knowing where someone will look.",
+    "The safest password is the one the server never sees.",
+    "AI can write the summary. It doesn't get to decide what counts as a break-in.",
+    "Event photography taught me to be ready before the moment. Security is the same job."
+  ],
   "impact": [
-    { "n": "769", "what": "automated tests pass", "where": "DeceptiForge backend" },
-    { "n": "195", "what": "automated tests pass", "where": "VaultTLS" },
-    { "n": "1,000", "what": "random test inputs", "where": "per VaultTLS decoder" },
-    { "n": "6", "what": "ML models delivered", "where": "Decibel's Lab internship" }
+    { "draw": "dots", "n": "769", "what": "automated tests pass", "where": "DeceptiForge backend. One dot per test." },
+    { "draw": "dots", "n": "195", "what": "automated tests pass", "where": "VaultTLS" },
+    { "draw": "flow", "n": "7", "what": "workflows automated", "where": "ASU IT support" },
+    { "draw": "bars", "n": "25%", "what": "less experiment time", "where": "Decibel's Lab internship" }
+  ],
+  "projects": [
+    { "id": "deceptiforge", "repo": "DeceptiForge", "title": "DeceptiForge", "text": ["Plants fake secrets in a codebase and", "raises an alert when one is touched."], "tech": "Python, FastAPI, Next.js, PostgreSQL" },
+    { "id": "vaulttls", "repo": "VAULTTLS", "title": "VaultTLS", "text": ["Password login where the server", "never receives the password."], "tech": "Python, OPAQUE-style login, Tamarin" },
+    { "id": "talentrush", "repo": "", "title": "TalentRush", "text": ["Job interviews that adapt to each", "answer. I lead the team."], "tech": "React, PyTorch, OpenAI API, AWS" },
+    { "id": "deepfake", "repo": "", "title": "Deepfake detection", "text": ["Tests how well video detectors hold", "up when someone tries to fool them."], "tech": "Python, FaceForensics++, Streamlit" }
   ],
   "timeline": [
-    { "when": "2021", "title": "Decibel's Lab", "text": ["Machine learning", "intern"] },
-    { "when": "2022", "title": "Verzeo", "text": ["IoT systems intern"] },
-    { "when": "Jan 2025", "title": "Arizona State", "text": ["Starts M.S. in", "Software Engineering"] },
-    { "when": "Sep 2025", "title": "TalentRush", "text": ["Leads an AI", "interview platform"] },
-    { "when": "May 2026", "title": "VaultTLS", "text": ["Secure channel with", "password login"] },
-    { "when": "Jul 2026", "title": "DeceptiForge", "text": ["Decoys that expose", "intruders"] },
-    { "when": "Aug 2026", "title": "ASU IT support", "text": ["Automates staff", "workflows"] },
-    { "when": "Dec 2026", "title": "Master's degree", "text": ["Next: a security", "engineering role"] }
+    { "date": "2021-07", "title": "Decibel's Lab", "text": ["Machine learning", "intern"] },
+    { "date": "2022-07", "title": "Verzeo", "text": ["IoT systems intern"] },
+    { "date": "2023-05", "title": "B.E. degree", "text": ["Electronics, Univ.", "of Mumbai"] },
+    { "date": "2025-01", "title": "Arizona State", "text": ["Starts M.S. in", "Software Eng."] },
+    { "date": "2025-09", "title": "TalentRush", "text": ["Leads an AI", "interview platform"] },
+    { "date": "2026-05", "title": "VaultTLS", "text": ["Secure channel with", "password login"] },
+    { "date": "2026-07", "title": "DeceptiForge", "text": ["Decoys that expose", "intruders"] },
+    { "date": "2026-08", "title": "ASU IT support", "text": ["Automates staff", "workflows"] },
+    { "date": "2026-12", "title": "Master's degree", "text": ["Software Engineering,", "Arizona State"], "wear": "cap" },
+    { "date": "", "title": "Next", "text": ["A security", "engineering role"] }
   ]
 }
