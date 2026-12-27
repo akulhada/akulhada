@@ -31,7 +31,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/timeline-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/timeline-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img src="assets/timeline-light.svg" alt="Timeline: 2021 machine learning intern at Decibel's Lab, 2022 IoT systems intern at Verzeo, January 2025 starts M.S. at Arizona State, September 2025 TalentRush, May 2026 VaultTLS, July 2026 DeceptiForge, August 2026 ASU IT support, December 2026 master's degree" width="100%">
+  <img src="assets/timeline-light.svg" alt="Timeline: 2021 Machine Learning Intern at Decibel's Lab, 2022 IoT systems Intern at Verzeo, January 2025 starts M.S. at Arizona State, September 2025 TalentRush, May 2026 VaultTLS, July 2026 DeceptiForge, August 2026 ASU IT support, December 2026 master's degree" width="100%">
 </picture>
 
 <br>
