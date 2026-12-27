@@ -1,0 +1,24 @@
+{
+  "login": "akulhada",
+  "name": "Advait Kulhada",
+  "role": ["Software engineer building", "security and AI systems"],
+  "theme": { "light": "#0F5C5C", "dark": "#12494A", "accent_on_dark": "#6CCBC1" },
+  "quote": ["A good trap and a good photograph", "need the same thing: knowing where", "someone will look."],
+  "quote_by": "Advait Kulhada, engineer and event photographer",
+  "impact": [
+    { "n": "769", "what": "automated tests pass", "where": "DeceptiForge backend" },
+    { "n": "195", "what": "automated tests pass", "where": "VaultTLS" },
+    { "n": "1,000", "what": "random test inputs", "where": "per VaultTLS decoder" },
+    { "n": "6", "what": "ML models delivered", "where": "Decibel's Lab internship" }
+  ],
+  "timeline": [
+    { "when": "2021", "title": "Decibel's Lab", "text": ["Machine learning", "intern"] },
+    { "when": "2022", "title": "Verzeo", "text": ["IoT systems intern"] },
+    { "when": "Jan 2025", "title": "Arizona State", "text": ["Starts M.S. in", "Software Engineering"] },
+    { "when": "Sep 2025", "title": "TalentRush", "text": ["Leads an AI", "interview platform"] },
+    { "when": "May 2026", "title": "VaultTLS", "text": ["Secure channel with", "password login"] },
+    { "when": "Jul 2026", "title": "DeceptiForge", "text": ["Decoys that expose", "intruders"] },
+    { "when": "Aug 2026", "title": "ASU IT support", "text": ["Automates staff", "workflows"] },
+    { "when": "Dec 2026", "title": "Master's degree", "text": ["Next: a security", "engineering role"] }
+  ]
+}
